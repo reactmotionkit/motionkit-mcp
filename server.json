@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.reactmotionkit/react-motionkit",
+  "title": "React MotionKit",
+  "description": "Find, plan and install React MotionKit animated components for shadcn/ui from your AI assistant.",
+  "version": "0.1.0",
+  "websiteUrl": "https://reactmotionkit.com/use-with-ai?utm_source=mcp-registry&utm_medium=mcp-directory&utm_campaign=lancio-dic",
+  "icons": [
+    {
+      "src": "https://reactmotionkit.com/brand/logo/icona-app-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://reactmotionkit.com/brand/logo/icona-app.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.reactmotionkit.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Your MotionKit registry token (from the dashboard) so answers say which pieces your plan includes. Free use needs no token.",
+          "isRequired": false,
+          "isSecret": true,
+          "value": "Bearer {motionkit_token}",
+          "variables": {
+            "motionkit_token": {
+              "description": "MotionKit registry token (rmk_...), from https://reactmotionkit.com/dashboard",
+              "isRequired": false,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
